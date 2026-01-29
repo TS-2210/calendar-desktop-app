@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+  
+}
+
+body {
+
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background: rgb(234, 126, 253);
+  user-select: none;
+  -webkit-app-region: drag;
+  background-image: url(winter.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.app {
+  padding: 16px;
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+.title{
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+}
